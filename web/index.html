@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>ELAA · Estudio Lirión, abogados en Independencia</title>
+  <meta name="description" content="ELAA · Estudio Lirión, Abogados Asociados. Abogados en Independencia, Lima, con respuesta eficaz: familia, civil, penal, laboral, previsional y administrativo. Primera consulta sin costo.">
+  <meta name="theme-color" content="#07122A">
+  <meta property="og:title" content="ELAA · Estudio Lirión, abogados en Independencia">
+  <meta property="og:description" content="Familia, civil, penal, laboral, previsional y administrativo. Primera consulta sin costo.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <link rel="icon" href="img/icono-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/icono-192.png">
+  <link rel="preload" as="image" href="img/hero-1600.jpg" imagesrcset="img/hero-1000.jpg 1000w, img/hero-1600.jpg 1600w, img/hero-2200.jpg 2200w" imagesizes="(min-width: 960px) 44vw, 100vw" fetchpriority="high">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Iconos (se definen una vez y se usan con <use>) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon fill="currentColor" points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="M5 12h14"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="m12 2 8 5H4Z"/></symbol>
+  <symbol id="i-hourglass" viewBox="0 0 24 24"><path d="M5 22h14"/><path d="M5 2h14"/><path d="M17 22v-4.172a2 2 0 0 0-.586-1.414L12 12l-4.414 4.414A2 2 0 0 0 7 17.828V22"/><path d="M7 2v4.172a2 2 0 0 0 .586 1.414L12 12l4.414-4.414A2 2 0 0 0 17 6.172V2"/></symbol>
+</svg>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ CABECERA (siempre visible) ============ -->
+<header class="nav" data-nav>
+  <div class="nav__bar">
+    <a class="brand" href="#inicio" aria-label="ELAA, Estudio Lirión, Abogados Asociados. Ir al inicio">
+      <img class="brand__iso" src="img/isotipo-260.png" alt="" width="260" height="366">
+      <img class="brand__word" src="img/wordmark-340.png" alt="" width="340" height="155">
+    </a>
+
+    <nav class="nav__menu" id="menu" aria-label="Principal">
+      <a class="nav__link" href="#servicios" data-sec="servicios"><span class="nav__ico"><svg class="i" aria-hidden="true"><use href="#i-scale"/></svg></span><span class="nav__txt">Servicios</span></a>
+      <a class="nav__link" href="#equipo" data-sec="equipo"><span class="nav__ico"><svg class="i" aria-hidden="true"><use href="#i-users"/></svg></span><span class="nav__txt">Equipo</span></a>
+      <a class="nav__link" href="#resenas" data-sec="resenas"><span class="nav__ico"><svg class="i i--fill" aria-hidden="true"><use href="#i-star"/></svg></span><span class="nav__txt">Reseñas</span></a>
+      <a class="nav__link" href="#sedes" data-sec="sedes"><span class="nav__ico"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="nav__txt">Sedes</span></a>
+      <a class="nav__link" href="#contacto" data-sec="contacto"><span class="nav__ico"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="nav__txt">Contacto</span></a>
+      <a class="btn btn--gold btn--sm nav__cta" href="https://wa.me/51991181765" data-wa data-wa-msg="Hola, quisiera una primera consulta.">
+        <span class="nav__ico"><svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg></span><span class="nav__txt">WhatsApp</span>
+      </a>
+    </nav>
+
+    <div class="nav__right">
+      <a class="nav__wa" href="https://wa.me/51991181765" data-wa data-wa-msg="Hola, quisiera una primera consulta." aria-label="Escribir por WhatsApp">
+        <svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="nav__bars" aria-hidden="true"></span><span class="nav__label" id="nav-label">Menú</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ============ PORTADA (pantalla completa) ============ -->
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <div class="wrap hero__grid">
+      <div class="hero__copy">
+        <h1 class="hero__title" id="hero-title">
+          <span class="ln"><span>Abogados en</span></span>
+          <span class="ln"><span class="gold">Independencia</span></span>
+          <span class="ln"><span>con respuesta <span class="gold">eficaz</span></span></span>
+        </h1>
+        <p class="hero__lead">Para familias y empresas. Primera consulta sin costo. Atención presencial y virtual, de lunes a sábado.</p>
+        <div class="hero__actions">
+          <a class="btn btn--gold btn--lg" href="https://wa.me/51991181765" data-wa data-wa-msg="Hola, quisiera una primera consulta.">
+            <svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg><span>Escribir por WhatsApp</span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="#servicios"><span>Ver servicios</span></a>
+        </div>
+        <ul class="stats" aria-label="El estudio en cifras">
+          <li><strong data-count="10" data-prefix="+">+10</strong><span>años de experiencia</span></li>
+          <li><strong data-count="6">6</strong><span>áreas del derecho</span></li>
+          <li><strong data-count="2">2</strong><span>abogados</span></li>
+        </ul>
+      </div>
+
+      <div class="hcar" id="hcar" role="group" aria-roledescription="carrusel" aria-label="Servicios del estudio" tabindex="0">
+        <div class="hcar__viewport" id="hcar-view">
+          <article class="hslide is-active">
+            <img src="img/hero-1600.jpg" srcset="img/hero-1000.jpg 1000w, img/hero-1600.jpg 1600w, img/hero-2200.jpg 2200w" sizes="(min-width: 960px) 44vw, 100vw" width="1600" height="900" fetchpriority="high" decoding="async"
+                 alt="Estatua de la justicia sobre un escritorio donde dos personas revisan y firman documentos junto a una carpeta del estudio.">
+          </article>
+        </div>
+      </div>
+    </div>
+
+    <div class="ticker" aria-label="Compromisos del estudio">
+      <ul class="ticker__list">
+        <li>Primera consulta sin costo</li>
+        <li>Atención presencial y virtual</li>
+        <li>Le informamos cómo va su caso</li>
+        <li>Total confidencialidad</li>
+      </ul>
+    </div>
+  </section>
+
+  <noscript>
+    <p class="noscript">Esta página necesita JavaScript para mostrar los servicios, el equipo y el mapa.
+      Puede escribirnos directamente por <a href="https://wa.me/51991181765">WhatsApp al 991 181 765</a>.</p>
+  </noscript>
+
+  <!-- ============ SERVICIOS (pantalla completa) ============ -->
+  <section class="sect sect--light" id="servicios" aria-labelledby="servicios-t">
+    <div class="wrap">
+      <header class="sect__head" data-reveal>
+        <h2 class="h2" id="servicios-t">Servicios</h2>
+        <p class="lede">Atendemos seis áreas del derecho. Elija la que se parece más a su caso.</p>
+      </header>
+      <ul class="tiles" id="tiles"></ul>
+      <div class="dots dots--ink tdots" id="tiles-dots" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- Detalle de un servicio -->
+  <dialog class="dlg" id="srv-dialog" aria-labelledby="dlg-title">
+    <button class="dlg__close" type="button" aria-label="Cerrar" id="dlg-close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="dlg__media"><img id="dlg-img" src="" alt="" width="1600" height="900"></div>
+    <div class="dlg__body">
+      <span class="dlg__ico" id="dlg-ico"></span>
+      <h3 class="dlg__title" id="dlg-title"></h3>
+      <p class="dlg__text" id="dlg-text"></p>
+      <p class="dlg__sub">Casos que atendemos</p>
+      <ul class="dlg__list" id="dlg-list"></ul>
+      <a class="btn btn--gold btn--lg" id="dlg-wa" href="https://wa.me/51991181765" data-wa>
+        <svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar por WhatsApp</span>
+      </a>
+    </div>
+  </dialog>
+
+  <!-- Perfil breve de un abogado (se abre desde la carta del equipo) -->
+  <dialog class="dlg dlg--team" id="team-dialog" aria-labelledby="td-name">
+    <button class="dlg__close" type="button" aria-label="Cerrar" id="td-close"><svg class="i" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="dlg__media dlg__portrait" id="td-portrait"></div>
+    <div class="dlg__body">
+      <span class="tag" id="td-tag"></span>
+      <h3 class="dlg__title" id="td-name"></h3>
+      <p class="dlg__cal" id="td-cal"></p>
+      <p class="dlg__text" id="td-text"></p>
+      <dl class="facts" id="td-facts"></dl>
+      <div class="dlg__foot">
+        <a class="btn btn--gold btn--lg" id="td-wa" href="https://wa.me/51991181765" data-wa>
+          <svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg><span>Consultar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ CÓMO TRABAJAMOS ============ -->
+  <section class="sect sect--light" id="proceso" aria-labelledby="proceso-t">
+    <div class="wrap">
+      <div class="proc" data-reveal>
+        <figure class="proc__fig">
+          <img src="img/proceso-1600.jpg" srcset="img/proceso-800.jpg 800w, img/proceso-1600.jpg 1600w" sizes="(min-width: 960px) 40vw, 100vw"
+               width="1600" height="900" loading="lazy" decoding="async" alt="Dos abogados suben juntos las escaleras del Palacio de Justicia.">
+        </figure>
+        <div class="proc__body">
+          <h2 class="h2 h2--sm" id="proceso-t">Cómo trabajamos</h2>
+          <p class="lede">Lo orientamos desde la primera consulta y lo acompañamos hasta resolver su caso.</p>
+          <ol class="steps">
+            <li>
+              <span class="steps__ico"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span>
+              <div><h3>Primera consulta sin costo</h3><p>Cuéntenos su caso por WhatsApp, por teléfono, en persona o de forma virtual.</p></div>
+            </li>
+            <li>
+              <span class="steps__ico"><svg class="i" aria-hidden="true"><use href="#i-doc"/></svg></span>
+              <div><h3>Orientación</h3><p>Le explicamos su situación y sus opciones legales en palabras sencillas.</p></div>
+            </li>
+            <li>
+              <span class="steps__ico"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>
+              <div><h3>Acompañamiento</h3><p>Llevamos su caso hasta resolverlo y le informamos cómo avanza.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EQUIPO (pantalla completa, carrusel infinito) ============ -->
+  <section class="sect sect--dark" id="equipo" aria-labelledby="equipo-t">
+    <div class="wrap">
+      <header class="sect__head" data-reveal>
+        <h2 class="h2" id="equipo-t">Equipo</h2>
+        <p class="lede">Los abogados del estudio. Deslice o toque una carta.</p>
+      </header>
+      <div class="scar scar--team" id="team-car" role="group" aria-roledescription="carrusel" aria-label="Abogados del estudio" tabindex="0" data-reveal>
+        <div class="scar__stage" id="team-stage"></div>
+      </div>
+      <p class="sr-only" id="team-live" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ RESEÑAS (pantalla completa, carrusel infinito) ============ -->
+  <section class="sect sect--tint" id="resenas" aria-labelledby="resenas-t">
+    <div class="wrap">
+      <header class="sect__head" data-reveal>
+        <h2 class="h2" id="resenas-t">Reseñas</h2>
+        <p class="lede">Opiniones de nuestros clientes.</p>
+      </header>
+      <div class="scar scar--rev" id="rev-car" role="group" aria-roledescription="carrusel" aria-label="Reseñas de clientes" tabindex="0" data-reveal>
+        <div class="scar__stage" id="rev-stage"></div>
+      </div>
+      <div class="scar__ctrl" data-reveal>
+        <button class="rbtn rbtn--light" id="rev-prev" type="button" aria-label="Reseña anterior"><svg class="i" aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <p class="count" id="rev-count" aria-hidden="true">1 / 1</p>
+        <button class="rbtn rbtn--light" id="rev-next" type="button" aria-label="Reseña siguiente"><svg class="i" aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+      <p class="sr-only" id="rev-live" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ============ SEDES (pantalla completa) ============ -->
+  <section class="sect sect--light" id="sedes" aria-labelledby="sedes-t">
+    <div class="wrap">
+      <header class="sect__head" data-reveal>
+        <h2 class="h2" id="sedes-t">Sedes</h2>
+        <p class="lede">Elija una sede para ver su ubicación en el mapa.</p>
+      </header>
+      <div class="sedes" data-reveal>
+        <div class="sedes__side">
+          <ul class="sedes__list" id="sedes-list" aria-label="Lista de sedes"></ul>
+          <div class="visit">
+            <h3>¿Quiere visitarnos?</h3>
+            <p>Escríbanos y coordinamos su visita.</p>
+            <a class="btn btn--navy btn--sm" href="https://wa.me/51991181765" data-wa data-wa-msg="Hola, quisiera coordinar una visita a la sede."><svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg><span>Escribir por WhatsApp</span></a>
+          </div>
+        </div>
+        <div class="sedes__map">
+          <div class="map" id="map" role="region" aria-label="Mapa de las sedes"></div>
+          <article class="scard" id="scard" hidden aria-live="polite"></article>
+          <p class="map__fail" id="map-fail" hidden>No se pudo cargar el mapa. Use el botón «Cómo llegar» de la tarjeta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACTO (pantalla completa) ============ -->
+  <section class="sect sect--dark contacto" id="contacto" aria-labelledby="contacto-t">
+    <div class="wrap">
+      <header class="sect__head" data-reveal>
+        <h2 class="h2" id="contacto-t">Cuéntenos su caso</h2>
+        <p class="lede">Déjenos sus datos y una breve descripción. Se abrirá WhatsApp con su mensaje listo para enviar.</p>
+      </header>
+
+      <form class="form" id="form-contacto" novalidate data-reveal>
+        <div class="form__grid">
+          <div class="field">
+            <label for="f-nombre">Nombre y apellido</label>
+            <input id="f-nombre" name="nombre" type="text" autocomplete="name" enterkeyhint="next" required>
+            <p class="field__err" id="f-nombre-err" role="alert" hidden>Escriba su nombre y apellido.</p>
+          </div>
+          <div class="field">
+            <label for="f-tel">Teléfono</label>
+            <input id="f-tel" name="telefono" type="tel" inputmode="tel" autocomplete="tel" enterkeyhint="next" required>
+            <p class="field__err" id="f-tel-err" role="alert" hidden>Escriba un teléfono válido.</p>
+          </div>
+          <div class="field">
+            <label for="f-mail">Correo electrónico (opcional)</label>
+            <input id="f-mail" name="correo" type="email" inputmode="email" autocomplete="email" enterkeyhint="next">
+          </div>
+          <div class="field">
+            <label for="f-area">Área de su consulta</label>
+            <select id="f-area" name="area"></select>
+          </div>
+          <div class="field field--full">
+            <label for="f-caso">Cuéntenos brevemente su caso</label>
+            <textarea id="f-caso" name="caso" rows="4" enterkeyhint="send"></textarea>
+          </div>
+        </div>
+        <button class="btn btn--navy btn--lg form__send" type="submit"><span>Enviar consulta</span></button>
+        <div class="or" role="separator"><span>o escríbanos directamente</span></div>
+        <a class="btn btn--outline btn--lg form__wa" href="https://wa.me/51991181765" data-wa data-wa-msg="Hola, quisiera una primera consulta.">
+          <svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg><span>Escribir por WhatsApp</span>
+        </a>
+      </form>
+
+      <ul class="cinfo" data-reveal>
+        <li><a href="tel:+51991181765" id="phone-link"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span><small>Teléfono</small><strong id="phone-txt">991 181 765</strong></span></a></li>
+        <li><a href="mailto:estudiolirion@gmail.com" id="mail-link"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span><small>Correo</small><strong id="mail-txt">estudiolirion@gmail.com</strong></span></a></li>
+        <li id="redes"></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ PIE ============ -->
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <img class="foot__logo" src="img/wordmark-680.png" alt="ELAA · Estudio Lirión · Abogados Asociados" width="680" height="310" loading="lazy" decoding="async">
+    <nav class="foot__nav" aria-label="Pie de página">
+      <a href="#servicios">Servicios</a>
+      <a href="#equipo">Equipo</a>
+      <a href="#resenas">Reseñas</a>
+      <a href="#sedes">Sedes</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <p class="foot__legal">
+      © <span id="year">2026</span> Estudio Lirión · ELAA Abogados Asociados.
+      La información de este sitio es general y no reemplaza una asesoría legal personalizada.
+    </p>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp (en el teléfono, solo el icono) -->
+<a class="fab" id="fab" href="https://wa.me/51991181765" data-wa data-wa-msg="Hola, quisiera una primera consulta." aria-label="Escribir por WhatsApp">
+  <svg class="i i--fill" aria-hidden="true"><use href="#i-wa"/></svg><span>WhatsApp</span>
+</a>
+
+<script src="vendor/leaflet/leaflet.js" defer></script>
+<script src="data/sitio.js" defer></script>
+<script src="data/servicios.js" defer></script>
+<script src="data/sedes.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>

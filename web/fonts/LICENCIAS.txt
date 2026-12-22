@@ -1,0 +1,9 @@
+Fuentes de esta web (todas con licencia SIL Open Font License 1.1, texto completo en ../css/OFL.txt) e incrustadas en ../css/fonts.css:
+
+- Libre Baskerville (títulos) — Copyright 2012 The Libre Baskerville Project Authors (https://github.com/impallari/Libre-Baskerville)
+- Cinzel (monograma del equipo y etiquetas) — Copyright 2020 The Cinzel Project Authors (https://github.com/NDISCOVER/Cinzel)
+- Public Sans (texto) — Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans)
+
+Mapa: Leaflet 1.9.4 (BSD-2-Clause, ver ../vendor/leaflet/LICENSE). Mosaicos de CARTO (basemaps) con datos de OpenStreetMap
+(© colaboradores de OpenStreetMap, https://www.openstreetmap.org/copyright; © CARTO, https://carto.com/attributions).
+La atribución debe seguir visible en el mapa.
